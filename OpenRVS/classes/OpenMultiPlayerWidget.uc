@@ -213,7 +213,7 @@ function UpdateInternetServerInfo()
 	bDetailsDirty = false;
 	ClearServerInfo();
 	if ( DetailView == None )
-		DetailView = new class'R6ServerList';
+		DetailView = new(none) class'R6ServerList';
 	DetailView.m_GameServerList.Remove(0,DetailView.m_GameServerList.Length);
 	for ( i = 0; i < ServerList.Length; i++ )
 	{
