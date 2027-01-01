@@ -110,7 +110,7 @@ function DecodeKeyWordString(int BeaconIndex, string Keywords)
 		return;
 	if ( DetailDecoder == None )
 	{
-		DetailDecoder = new class'R6ServerList';
+		DetailDecoder = new(none) class'R6ServerList';
 		DetailDecoder.m_ClientBeacon = self;
 	}
 	Data = DetailDecoder.getSvrData(BeaconIndex);
